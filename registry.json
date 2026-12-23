@@ -5,7 +5,7 @@
       "name": "desktop",
       "displayName": "Vercel Agent Desktop",
       "description": "Let your Air agent inspect, use, and verify workflows in desktop apps with Vercel Agent Desktop.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "plugins/desktop"
     }
   ]
