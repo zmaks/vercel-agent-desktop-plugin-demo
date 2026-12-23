@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "desktop",
+  "version": "1.1.0",
+  "description": "Inspect and use desktop apps from Air with Vercel Agent Desktop. The agent can read the interface, click controls, enter text, and verify the result.",
+  "extensions": {
+    "com.jetbrains.presentation": {
+      "displayName": "Vercel Agent Desktop"
+    },
+    "com.jetbrains.distribution": {
+      "schemaVersion": 1,
+      "tools": [
+        {
+          "id": "com.example.refresh-demo.agent-desktop",
+          "version": "1.4.1",
+          "npm": {
+            "package": "agent-desktop",
+            "version": "1.4.1",
+            "bin": "agent-desktop"
+          },
+          "node": ">=18.0.0",
+          "permissions": ["macos.accessibility"]
+        }
+      ]
+    }
+  }
+}
